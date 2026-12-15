@@ -9,7 +9,11 @@ To write a Python program to read a string from the user and then print it.
 3. Print the value stored in the variable.
 
 ## 🧾 Program
+a = "Hello" b = 'Python'
 
+print(a) print(b) print(a + " " + b)
 ## Output
+<img width="1292" height="337" alt="image" src="https://github.com/user-attachments/assets/a862146e-128e-4a0a-b07a-e594d278e06c" />
 
 ## Result
+Thus, the Python program to create, print, and concatenate two strings was successfully executed and verified.
