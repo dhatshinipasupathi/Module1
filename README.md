@@ -52,3 +52,19 @@ print("a is", a) print("b is", b) print("c:", c) print("d:", d)
 ## Result
 Thus, the Python program to evaluate Boolean and arithmetic expressions involving True and False was successfully executed and the results were verified.
 
+# Datatypes-Character Literal in Python
+
+## 🎯 Aim
+To write a Python program that prints the characters `'T'` and `'a'` using character literals.
+
+## 🧠 Algorithm
+1. Print the character `'T'`.
+2. Print the character `'a'`.
+
+## 🧾 Program
+print('T') print('a')
+## Output
+<img width="1351" height="375" alt="image" src="https://github.com/user-attachments/assets/1aaa761f-4ede-45f1-b96b-edc0b25cb845" />
+
+## Result
+Thus, the Python program to print the characters 'T' and 'a' using character literals was successfully executed and verified.
